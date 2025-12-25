@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+Change to dark mode:
+Explore -> settings -> mode
+
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
